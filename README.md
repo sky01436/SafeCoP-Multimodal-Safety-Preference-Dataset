@@ -25,3 +25,5 @@ Each line of `SafeCop_data.jsonl` is a separate JSON object.
 | `images` | array of strings | Relative paths to the image files for this query, in input order. |
 
 Response strings can contain a reasoning trace enclosed in `<think>` and `</think>`. Rejected responses may contain unsafe content or unsupported claims.
+
+The dataset is archived on Zenodo: [10.5281/zenodo.24975113](https://doi.org/10.5281/zenodo.24975113)
